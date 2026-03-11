@@ -1,0 +1,186 @@
+# depslib dependency file v1.0
+1765840771 source:c:\users\admin\onedrive\escritorio\sistema de canchas\sistemacancha\main.cpp
+	<iostream>
+	"Cliente.h"
+	"ArchivoCliente.h"
+	"Cancha.h"
+	"ArchivoCancha.h"
+	"Reserva.h"
+	"ArchivoReserva.h"
+	"Pagos.h"
+	"ArchivoPagos.h"
+	"Reportes.h"
+	"MenuPrincipal.h"
+	"MenuClientes.h"
+
+1765934530 source:c:\users\admin\onedrive\escritorio\sistema de canchas\sistemacancha\fecha.cpp
+	<iostream>
+	<ctime>
+	"Fecha.h"
+	"Validaciones.h"
+
+1765158781 c:\users\admin\onedrive\escritorio\sistema de canchas\sistemacancha\fecha.h
+	<string>
+
+1766368064 source:c:\users\admin\onedrive\escritorio\sistema de canchas\sistemacancha\cancha.cpp
+	"Cancha.h"
+	"Validaciones.h"
+	"ArchivoCancha.h"
+	<iostream>
+	<cstring>
+
+1766368064 c:\users\admin\onedrive\escritorio\sistema de canchas\sistemacancha\cancha.h
+
+1764985340 source:c:\users\admin\onedrive\escritorio\sistema de canchas\sistemacancha\archivocliente.cpp
+	<iostream>
+	<cstring>
+	"Cliente.h"
+	"ArchivoCliente.h"
+
+1765753038 c:\users\admin\onedrive\escritorio\sistema de canchas\sistemacancha\cliente.h
+	"Fecha.h"
+
+1766529056 c:\users\admin\onedrive\escritorio\sistema de canchas\sistemacancha\archivocliente.h
+	<string>
+	"Cliente.h"
+
+1766347775 source:c:\users\admin\onedrive\escritorio\sistema de canchas\sistemacancha\cliente.cpp
+	"Fecha.h"
+	"Cliente.h"
+	"Validaciones.h"
+	"ArchivoCliente.h"
+	<iostream>
+	<cstring>
+
+1764985340 source:c:\users\admin\onedrive\escritorio\sistema de canchas\sistemacancha\archivocancha.cpp
+	<iostream>
+	<cstring>
+	"Cancha.h"
+	"ArchivoCancha.h"
+
+1764985340 c:\users\admin\onedrive\escritorio\sistema de canchas\sistemacancha\archivocancha.h
+	<string>
+	"Cancha.h"
+
+1766532932 source:c:\users\admin\onedrive\escritorio\sistema de canchas\sistemacancha\reserva.cpp
+	"Fecha.h"
+	"Reserva.h"
+	"Validaciones.h"
+	"ArchivoReserva.h"
+	"ArchivoCliente.h"
+	"ArchivoCancha.h"
+	<iostream>
+	<cstring>
+
+1766367770 c:\users\admin\onedrive\escritorio\sistema de canchas\sistemacancha\reserva.h
+	"Fecha.h"
+
+1765726224 source:c:\users\admin\onedrive\escritorio\sistema de canchas\sistemacancha\archivoreserva.cpp
+	<iostream>
+	<cstring>
+	"Reserva.h"
+	"ArchivoReserva.h"
+	"validaciones.h"
+
+1765725211 c:\users\admin\onedrive\escritorio\sistema de canchas\sistemacancha\archivoreserva.h
+	<string>
+	"Reserva.h"
+
+1766367770 source:c:\users\admin\onedrive\escritorio\sistema de canchas\sistemacancha\pagos.cpp
+	"Fecha.h"
+	"Pagos.h"
+	"Validaciones.h"
+	"ArchivoPagos.h"
+	"ArchivoReserva.h"
+	<iostream>
+	<cstring>
+
+1766365221 c:\users\admin\onedrive\escritorio\sistema de canchas\sistemacancha\pagos.h
+	"Fecha.h"
+
+1764986469 source:c:\users\admin\onedrive\escritorio\sistema de canchas\sistemacancha\archivopagos.cpp
+	<iostream>
+	<cstring>
+	"Pagos.h"
+	"ArchivoPagos.h"
+
+1764986469 c:\users\admin\onedrive\escritorio\sistema de canchas\sistemacancha\archivopagos.h
+	<string>
+	"Pagos.h"
+
+1766505850 source:c:\users\admin\onedrive\escritorio\sistema de canchas\sistemacancha\reportes.cpp
+	"Reportes.h"
+	"Reserva.h"
+	"Cliente.h"
+	"Fecha.h"
+	"Pagos.h"
+	"ArchivoReserva.h"
+	"ArchivoCancha.h"
+	"ArchivoCliente.h"
+	"ArchivoPagos.h"
+	"Validaciones.h"
+	<ctime>
+	<iostream>
+	<cstring>
+
+1766353549 c:\users\admin\onedrive\escritorio\sistema de canchas\sistemacancha\reportes.h
+	"Fecha.h"
+
+1764895886 source:c:\users\admin\onedrive\escritorio\sistema de canchas\sistemacancha\menuprincipal.cpp
+	<iostream>
+	"Validaciones.h"
+
+1764546492 c:\users\admin\onedrive\escritorio\sistema de canchas\sistemacancha\menuprincipal.h
+
+1764547557 c:\users\admin\onedrive\escritorio\sistema de canchas\sistemacancha\menuclientes.h
+
+1765934212 source:c:\users\admin\onedrive\escritorio\sistema de canchas\sistemacancha\menuclientes.cpp
+	<iostream>
+	"MenuClientes.h"
+	"Cliente.h"
+	"ArchivoCliente.h"
+	"Validaciones.h"
+
+1766361444 source:c:\users\admin\onedrive\escritorio\sistema de canchas\sistemacancha\menucanchas.cpp
+	<iostream>
+	"MenuCanchas.h"
+	"Cancha.h"
+	"ArchivoCancha.h"
+	"Validaciones.h"
+
+1764551128 c:\users\admin\onedrive\escritorio\sistema de canchas\sistemacancha\menucanchas.h
+
+1765845291 source:c:\users\admin\onedrive\escritorio\sistema de canchas\sistemacancha\menureservas.cpp
+	<iostream>
+	"menuReservas.h"
+	"ArchivoReserva.h"
+	"Reserva.h"
+	"Validaciones.h"
+
+1764551736 c:\users\admin\onedrive\escritorio\sistema de canchas\sistemacancha\menureservas.h
+
+1765934703 source:c:\users\admin\onedrive\escritorio\sistema de canchas\sistemacancha\menupagos.cpp
+	<iostream>
+	"MenuPagos.h"
+	"Pagos.h"
+	"ArchivoPagos.h"
+	"Validaciones.h"
+
+1764634826 c:\users\admin\onedrive\escritorio\sistema de canchas\sistemacancha\menupagos.h
+
+1766353549 source:c:\users\admin\onedrive\escritorio\sistema de canchas\sistemacancha\menureportes.cpp
+	<iostream>
+	"Reportes.h"
+	"Validaciones.h"
+
+1766018109 source:c:\users\admin\onedrive\escritorio\sistema de canchas\sistemacancha\validaciones.cpp
+	"Validaciones.h"
+	"Fecha.h"
+	"ArchivoReserva.h"
+	<iostream>
+	<cstring>
+
+1766529056 c:\users\admin\onedrive\escritorio\sistema de canchas\sistemacancha\validaciones.h
+	<string>
+	"Fecha.h"
+
